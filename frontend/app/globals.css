@@ -115,6 +115,8 @@ html {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
 
+  --animate-spin-slow: spin 25s linear infinite;
+
   /* Define brand colors */
   --color-primary-50: #fff7ed;
   --color-primary-100: #ffedd5;
@@ -140,3 +142,17 @@ html {
   --color-secondary-900: #0f172a;
   --color-secondary-950: #020617;
 }
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 25s linear infinite;
+}
+
